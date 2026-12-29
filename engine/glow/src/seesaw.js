@@ -1,5 +1,5 @@
 window.SUNX=880;const PX=540,PY=GR-92,HL=270,AMAX=Math.asin(78/HL);
-function saw(a,k){const c=mixc([150,120,110],[214,140,80],k);g.beginPath();g.moveTo(PX-44,GR);g.lineTo(PX,PY);g.lineTo(PX+44,GR);g.closePath();g.fillStyle=mixc([60,76,118],[150,84,56],k);g.fill();
+function saw(a,k){const c=mixc([150,120,110],[92,38,18],k);g.beginPath();g.moveTo(PX-44,GR);g.lineTo(PX,PY);g.lineTo(PX+44,GR);g.closePath();g.fillStyle=mixc([60,76,118],[92,38,18],k);g.fill();
  const ca=Math.cos(a),sa=Math.sin(a);glow('rgba(255,200,110,.5)',12);line([[PX-HL*ca,PY+HL*sa],[PX+HL*ca,PY-HL*sa]],14,c);noglow();
  for(const s of[-1,1]){const ex=PX+s*(HL-46)*ca,ey=PY-s*(HL-46)*sa;line([[ex,ey],[ex+s*-6,ey-40]],7,c);line([[ex+s*-14,ey-40],[ex+s*2,ey-40]],7,c)}dot(PX,PY,9,'#cfdcf2')}
 // seat point of each end (s=-1 left, 1 right)
