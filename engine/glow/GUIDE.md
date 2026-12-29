@@ -28,4 +28,4 @@ Realistic UK figures. Calculate them in the scene code AND check them again in s
 Story in one or two short lines, the same question as the reel + "Tell me in the comments 👇", for finance the example note, then "Follow @twopath.stories for one story, two paths, every day." and 5 hashtags ending #twopaths.
 
 ## Metaphors already used
-boat leak; cracking ice; snowball/snowman; rocks and pickaxe; umbrella in rain; debt pit filled with coins; New Year hill; boulder "problem"; savings jar and broken boiler; lantern on dark road; dinner table and phones; coin stacks by age. Add yours here.
+boat leak; cracking ice; snowball/snowman; rocks and pickaxe; umbrella in rain; debt pit filled with coins; New Year hill; boulder "problem"; savings jar and broken boiler; lantern on dark road; dinner table and phones; coin stacks by age; seed dug up vs watered (roots); seesaw taking turns; down escalator of card interest. Add yours here.

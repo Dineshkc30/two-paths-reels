@@ -59,7 +59,30 @@ def early():
     global fx;fx=N0()
     for i in range(24):add(fx,coin(1+.02*i),1.6+i*.42+.4,.24)
     for a in(12.4,):add(fx,thud(60,.6),a,.7);chime(a,(76,79,84,88,91))
-KEY=dict(rocks=-2,newyear=2,lantern=-4,umbrella=0,problem=-3,table=3,debt=-5,payday=1,early=-1)
+def seed():
+    global fx;fx=wind(.03)
+    for i in range(6):
+        a=1.6+i*2.1
+        if a<12:add(fx,crunch(.22),a+.1,.45);chime(a+.85,(72,69),.1,.12)
+    for i in range(7):
+        a=1.6+i*1.6+.2
+        if a<12.2:t=tt(.9);add(fx,bp(rg.normal(size=len(t)),1500,6000)*np.sin(np.pi*t/.9),a,.12)
+    add(fx,popp(700),10.7,.3);add(fx,whoosh(.9),12.4,.6);add(fx,thud(70,.5),12.5,.6);chime(12.8,(76,79,84,88,91))
+def seesaw():
+    global fx;fx=wind(.03)
+    for i in range(12):
+        a=1.6+.9*i
+        if a<12.6:add(fx,thud(120,.18),a,.5);add(fx,popp(500+40*(i%4)),a+.45,.15)
+    for a in(4,6.1,8.2,10.3):chime(a,(79,84),.1)
+    add(fx,whoosh(.5),12.4,.5);chime(12.8,(76,79,84,88))
+def escalator():
+    global fx;fx=bp(rg.normal(size=N),60,300)*.25*np.clip((T-1.4)/.4,0,1)*np.clip((15-T)/1.5,0,1)
+    for i in range(26):
+        a=1.6+i/25*10.8
+        add(fx,tick(),a,.35)
+    steps(1.7,12.2,.29,.18)
+    add(fx,thud(60,.6),12.4,.7);chime(12.45,(76,79,84,88,91))
+KEY=dict(rocks=-2,newyear=2,lantern=-4,umbrella=0,problem=-3,table=3,debt=-5,payday=1,early=-1,seed=2,seesaw=0,escalator=-2)
 O=[[0,1,2,3,4,5,6,7],[0,2,1,3,2,4,3,5],[4,3,2,1,0,1,2,3],[0,3,2,4,1,3,2,5]]
 if __name__=='__main__':
     for i,n in enumerate(sys.argv[1:]or KEY):
