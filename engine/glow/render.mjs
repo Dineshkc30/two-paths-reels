@@ -1,0 +1,11 @@
+import http from 'http';import fs from 'fs';import path from 'path';import {spawn} from 'child_process';import pp from 'puppeteer-core';
+const [,,name,mode,arg]=process.argv;const root=process.cwd();
+const srv=http.createServer((q,s)=>{const f=path.join(root,decodeURIComponent(q.url.split('?')[0]));fs.readFile(f,(e,d)=>{if(e){if(!f.includes('favicon'))console.log('404',f);s.writeHead(404);return s.end()}s.writeHead(200,{'content-type':{'.html':'text/html','.js':'text/javascript','.json':'application/json'}[path.extname(f)]||'application/octet-stream'});s.end(d)})}).listen(0,'127.0.0.1');
+await new Promise(r=>srv.on('listening',r));const port=srv.address().port;
+async function open(){const b=await pp.launch({executablePath:process.env.CHROME||'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true,protocolTimeout:300000,args:['--use-angle=d3d11','--enable-gpu','--ignore-gpu-blocklist','--hide-scrollbars','--force-color-profile=srgb'],defaultViewport:{width:1080,height:1920}});
+ const p=await b.newPage();p.on('console',m=>['error','warn'].includes(m.type())&&console.log(m.text().slice(0,300)));p.on('pageerror',e=>console.log('ERR',e.message));await p.goto(`http://127.0.0.1:${port}/src/${name}.html`);await p.waitForFunction('window.ready',{timeout:40000});return[b,p]}
+const shotAt=async(p,t,o)=>{await p.evaluate(t=>new Promise(r=>{window.renderAt(t);requestAnimationFrame(()=>requestAnimationFrame(r))}),t);return p.screenshot(o)};
+if(mode==='still'){const[b,p]=await open();fs.mkdirSync('stills',{recursive:true});for(const t of arg.split(',')){const s=Date.now();await shotAt(p,+t,{path:`stills/${name}_${(+t).toFixed(1).padStart(4,'0')}.jpg`,type:'jpeg',quality:88});console.log(t,Date.now()-s,'ms')}await b.close()}
+else{const fps=30,dur=+arg,N=Math.round(dur*fps),K=3;fs.rmSync(`frames/${name}`,{recursive:true,force:true});fs.mkdirSync(`frames/${name}`,{recursive:true});let next=0;const t0=Date.now();
+ await Promise.all([...Array(K)].map(async()=>{const[b,p]=await open();while(next<N){const i=next++;await shotAt(p,i/fps,{path:`frames/${name}/${String(i).padStart(5,'0')}.jpg`,type:'jpeg',quality:95});if(i%150==0)console.log(i,N,((Date.now()-t0)/1000|0)+'s')}await b.close()}))}
+srv.close();process.exit(0);
