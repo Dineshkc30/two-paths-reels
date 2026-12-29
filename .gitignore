@@ -1,0 +1,6 @@
+node_modules/
+engine/glow/frames/
+engine/glow/stills/
+engine/glow/audio/
+engine/glow/*.jpg
+__pycache__/

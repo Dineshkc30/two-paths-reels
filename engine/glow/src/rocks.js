@@ -1,0 +1,15 @@
+window.SUNX=170;const PER=.62;
+function swing(q){const h=S(q,0,.55)-P(q,.70,.84)**2;return{pose:{lean:lerp(.3,-.08,h),tilt:.3,cr:lerp(10,0,h),hl:[lerp(62,-2,h),lerp(-128,-222,h)],hr:[lerp(76,14,h),lerp(-134,-232,h)],fl:[-30,0],fr:[30,0],er:h>.5?-1:1,el:h>.5?-1:1},a:lerp(.12,-2.35,h)}}
+const pick=a=>(A,B)=>at(B[0],B[1],1,a,()=>{line([[-22,0],[84,0]],9,'#c98d4e');g.beginPath();g.moveTo(74,-44);g.quadraticCurveTo(102,0,74,44);g.lineWidth=11;g.strokeStyle='#dfeaff';g.lineCap='round';g.stroke()});
+const RX=[232,412,592,772,952];
+function topS(t){ground(t,0);const T=t-1.6,i=cl(Math.floor(T/2),0,4),f=T/2-i,end=t>11.6;RX.forEach((x,j)=>{const done=j<i||end?1:j==i?cl(f*1.2):0;boulder(x,GR-44,54,0,j*7,0,{crack:.17*done*(T>0?1:0)})});
+ const dim=S(t,12.6,15);let o,x=RX[i]-54-104;if(t<1.6)o={hold:pick(1.05),hr:[34,-120],hl:[-26,-95]};else if(!end){const mv=i<4?S(f,.84,1):0;if(mv>0){x+=180*mv;o={...walk(t*13),hold:pick(-2.2),y:0};o.hr=[20,-150]}else{const q=(T/PER)%1,s=swing(q);o={...s.pose,hold:pick(s.a)};if(q>.84&&q<1)burst(t,t-(q-.84)*PER,RX[i]-50,GR-70,7,60,['#fff','#ffd9a0'],.25)}}else{x=RX[4]-158;o=mixP({hl:[-26,-95],hr:[30,-95]},SIT,S(t,11.8,12.5))}
+ if(end)at(x-70,GR-8,.9,-.1,()=>pick(0)(0,[0,0]));
+ fig({...o,x,y:GR+2,s:.9,dim:dim*.85});dimTop(t,14.6);lab(t,0,'KEEPS SWITCHING',RED)}
+function bottom(t){const k=S(t,12.6,15.4),c=.05+.95*P(t,2,12.2)**1.3,sp=62*(1-(1-P(t,12.45,13.2))**3),R=138,X=700,Y=GR-116;ground(t,k);const hit=12.4;
+ if(sp>0){g.save();g.globalCompositeOperation='lighter';const r=360*S(t,12.45,13);const G=g.createRadialGradient(X,Y,5,X,Y,r+1);G.addColorStop(0,'rgba(255,225,140,.95)');G.addColorStop(1,'rgba(255,180,60,0)');g.fillStyle=G;g.fillRect(0,0,1080,PH);g.restore()}
+ const T=t-1.6,q=t>1.6&&t<11.7?(T/PER)%1:0,sh=q>.84&&q<.95?4*Math.sin(t*90):0;boulder(X+sh,Y,R,0,3,k,{crack:t>1.6?c:0,split:sp});
+ if(sp>0){const gy=lerp(Y+30,Y-10,S(t,12.6,13.6))+5*Math.sin(t*2);at(X,gy,S(t,12.5,13.1)*1.15,0,()=>{glow('rgba(255,220,120,1)',40);g.beginPath();[[-46,-14],[-26,-40],[26,-40],[46,-14],[0,48]].forEach((z,i)=>i?g.lineTo(...z):g.moveTo(...z));g.closePath();g.fillStyle='#ffc933';g.fill();noglow();g.lineWidth=5;g.strokeStyle='#8a5208';g.lineJoin='round';g.stroke();line([[-46,-14],[46,-14]],4,'#fff8dc');line([[-26,-40],[-12,-14],[0,48],[12,-14],[26,-40]],3,'#fff8dc')})}
+ let o,x=X-R-122;if(t<1.6)o={hold:pick(1.05),hr:[34,-120]};else if(t<11.7){const s=swing(q);o={...s.pose,hold:pick(s.a)};if(q>.84)burst(t,t-(q-.84)*PER,X-R+4,Y+4,8,70,['#fff','#ffd9a0'],.25)}else if(t<12.9){const s=swing(lerp(0,.84,t<12.2?P(t,11.7,12.2)*.8:lerp(.8,1,P(t,12.2,12.42))));o={...s.pose,hold:pick(s.a)}}else{o=mixP(swing(.84).pose,cheer(t),S(t,12.9,13.5));at(x-86,GR-8,.9,-.1,()=>pick(0)(0,[0,0]))}
+ fig({...o,x,y:GR+2,s:.98,k});burst(t,12.42,X,Y,34,330,['#ffd36a','#fff','#b9c9e6'],1.3);motes(t,k);lab(t,0,'STAYS WITH ONE',GOLD,540,null,k,1)}
+go({title:'SAME 100 HITS.',clock:[[1.6,'HIT 1'],[3.6,'HIT 20'],[5.6,'HIT 40'],[7.6,'HIT 60'],[9.6,'HIT 80'],[11.5,'HIT 99'],[12.42,'HIT 100']],c1:'EFFORT ISN\'T ENOUGH.',c2:'STAY WITH ONE.',csize:62,q:['WHAT DO YOU KEEP','QUITTING TOO EARLY?']});
