@@ -82,7 +82,28 @@ def escalator():
         add(fx,tick(),a,.35)
     steps(1.7,12.2,.29,.18)
     add(fx,thud(60,.6),12.4,.7);chime(12.45,(76,79,84,88,91))
-KEY=dict(rocks=-2,newyear=2,lantern=-4,umbrella=0,problem=-3,table=3,debt=-5,payday=1,early=-1,seed=2,seesaw=0,escalator=-2)
+def row():
+    global fx;fx=wind(.03)+bp(rg.normal(size=N),150,700)*.05
+    for i in range(10):
+        a=1.6+i*1.05+.1
+        if a<12.2:add(fx,splash(.4),a,.35);add(fx,popp(300),a+.02,.12)
+    t=tt(2.5);add(fx,bp(rg.normal(size=len(t)),300,2500)*np.sin(np.pi*t/2.5),6.4,.25)
+    add(fx,thud(80,.4),12.4,.6);steps(12.9,13.6,.25,.3);chime(12.9,(76,79,84,88))
+def lights():
+    global fx;fx=wind(.025)
+    for i in range(24):
+        a=1.9+i*.43
+        add(fx,bell(sound.m(84+[0,4,7,12][i%4]),.5),a+.4,.12)
+    add(fx,whoosh(.7),6.9,.4);add(fx,thud(60,.8),7.6,.9);add(fx,crunch(.9),7.62,.4)
+    for a in(7.85,8.05):add(fx,thud(70,.4),a,.5)
+    steps(9.6,12.2,.45,.2);chime(12.45,(76,79,84,88,91))
+def pension():
+    global fx;fx=N0()
+    for i in range(24):
+        a=1.75+i*.44
+        if a<12:add(fx,coin(1+.01*i),a+.36,.2);add(fx,coin(1.2+.01*i),a+.44,.14);add(fx,coin(1.5),a+.46,.08)
+    add(fx,thud(60,.6),12.4,.7);chime(12.45,(76,79,84,88,91))
+KEY=dict(rocks=-2,newyear=2,lantern=-4,umbrella=0,problem=-3,table=3,debt=-5,payday=1,early=-1,seed=2,seesaw=0,escalator=-2,row=2,lights=-3,pension=1)
 O=[[0,1,2,3,4,5,6,7],[0,2,1,3,2,4,3,5],[4,3,2,1,0,1,2,3],[0,3,2,4,1,3,2,5]]
 if __name__=='__main__':
     for i,n in enumerate(sys.argv[1:]or KEY):

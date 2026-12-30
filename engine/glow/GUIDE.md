@@ -30,4 +30,4 @@ Story in one or two short lines, the same question as the reel + "Tell me in the
 Check props at sunrise: brown or orange objects vanish against the dawn, so darken them (e.g. [92,38,18]) as k goes to 1.
 
 ## Metaphors already used
-boat leak; cracking ice; snowball/snowman; rocks and pickaxe; umbrella in rain; debt pit filled with coins; New Year hill; boulder "problem"; savings jar and broken boiler; lantern on dark road; dinner table and phones; coin stacks by age; seed dug up vs watered (roots); seesaw taking turns; down escalator of card interest. Add yours here.
+boat leak; cracking ice; snowball/snowman; rocks and pickaxe; umbrella in rain; debt pit filled with coins; New Year hill; boulder "problem"; savings jar and broken boiler; lantern on dark road; dinner table and phones; coin stacks by age; seed dug up vs watered (roots); seesaw taking turns; down escalator of card interest; sailboat waiting for wind vs paddling to an island; one birthday firework vs a string of fairy lights added one a day; employer matching coins into a pension pot. Add yours here.

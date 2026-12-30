@@ -1,0 +1,18 @@
+# Learnings (Instagram @twopath.stories)
+Score = likes + 3 x comments. Only posts 24 h+ old. Compared within the same theme. Views, saves and Facebook are not available.
+
+## 30 Dec 2026 (data pulled for reels of 4 Jan 2027)
+28 posts. All but one are old light-paper reels; the first glow reel (boat, 30 Dec 07:00) is under 24 h old, so not scored yet.
+- Motivation: lift vs stairs 9, brick-by-brick house 6, bamboo/door 2, skill/rejection 1, workouts 0. Best = slow building vs waiting/shortcut, shown with one simple object.
+- Relationship: letter beats expensive gift 4, win vs understand an argument 3, joint account 2, call Mum/storm 1, light left on/table/pause 0. Best = small, cheap acts beating big ones; "which one are you" style.
+- Finance: £20,000 car vs invest 10 (7 likes + the page's only comment, "Which one would you pick?"), others 0-1. Best = one big concrete choice with two £ end results.
+- How sure: low. Totals are tiny (0-10), so these are hints, not proof.
+
+### Tried on 4 Jan 2027
+- 07 g16 row: waiting for wind vs paddling (builds on lift vs stairs: waiting vs doing).
+- 12 g17 lights: one birthday firework vs one fairy light a day (builds on letter vs gift). NEW THING: question asks for a specific personal answer ("What small thing do they do for you?") instead of "which one are you?".
+- 19 g18 pension: opt out vs stay in workplace pension (builds on car vs invest: one choice, two £ totals, "would you...?" question).
+
+### To check next time
+- Do glow reels beat the old light-paper average (about 1-2 likes)?
+- Does the specific-answer question get more comments than "which one are you?"?
