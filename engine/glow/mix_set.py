@@ -103,7 +103,27 @@ def pension():
         a=1.75+i*.44
         if a<12:add(fx,coin(1+.01*i),a+.36,.2);add(fx,coin(1.2+.01*i),a+.44,.14);add(fx,coin(1.5),a+.46,.08)
     add(fx,thud(60,.6),12.4,.7);chime(12.45,(76,79,84,88,91))
-KEY=dict(rocks=-2,newyear=2,lantern=-4,umbrella=0,problem=-3,table=3,debt=-5,payday=1,early=-1,seed=2,seesaw=0,escalator=-2,row=2,lights=-3,pension=1)
+stepfx=steps
+def steps():
+    global fx;fx=wind(.03)
+    for i in range(15):
+        a=1.9+i*.68+.45
+        add(fx,thud(110,.2),a,.45);add(fx,crunch(.12),a+.01,.2)
+    for i in range(10):
+        a=2.4+i*1.0
+        if a<11.8:add(fx,whoosh(.25),a,.18);add(fx,thud(85,.22),a+.5,.35)
+    stepfx(12.2,14.6,.3,.3);add(fx,thud(70,.4),14.6,.5);chime(14.6,(76,79,84,88))
+def pace():
+    global fx;fx=wind(.03);stepfx(0,12.2,.42,.22)
+    for a in(3.2,4.25,5.3,6.35,7.4,8.45,9.5,10.55,11.6):chime(a,(79,83),.1,.08)
+    t=tt(1.5);add(fx,slide(520,330,1.5)*.5,10.4,.12);chime(12.6,(76,79,84,88,91))
+def hook():
+    global fx;fx=wind(.03);add(fx,slide(900,500,1.2),0.1,.08)
+    for i in range(5):add(fx,coin(1+.03*i),1.9+i*.45+.38,.3)
+    for i in range(4):add(fx,coin(1.4),1.9+.45*4+.4+(i+1)*1.6,.18)
+    add(fx,popp(900),2.25,.4);add(fx,tick(),2.3,.6)
+    add(fx,whoosh(.5),12.3,.6);add(fx,slide(700,180,1.1),12.4,.25);add(fx,thud(60,.6),12.9,.5);chime(13,(76,79,84,88))
+KEY=dict(rocks=-2,newyear=2,lantern=-4,umbrella=0,problem=-3,table=3,debt=-5,payday=1,early=-1,seed=2,seesaw=0,escalator=-2,row=2,lights=-3,pension=1,steps=-2,pace=3,hook=0)
 O=[[0,1,2,3,4,5,6,7],[0,2,1,3,2,4,3,5],[4,3,2,1,0,1,2,3],[0,3,2,4,1,3,2,5]]
 if __name__=='__main__':
     for i,n in enumerate(sys.argv[1:]or KEY):

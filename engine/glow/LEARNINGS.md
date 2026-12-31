@@ -16,3 +16,17 @@ Score = likes + 3 x comments. Only posts 24 h+ old. Compared within the same the
 ### To check next time
 - Do glow reels beat the old light-paper average (about 1-2 likes)?
 - Does the specific-answer question get more comments than "which one are you?"?
+
+## 31 Dec 2026 (data pulled for reels of 5 Jan 2027)
+31 posts. First glow reel now 24 h+ old: boat leak (motivation) 2 likes, 0 comments. Old light-paper motivation reels: 0-9, most 0-2. Sorry/fight (12) 3 likes and snowball (19) 0 likes are under 24 h, not scored yet.
+- Still only one comment on the whole page (car vs invest). Comments are the main gap.
+- How sure: very low. One glow reel scored; a 2-like result is in the normal range, not proof either way.
+
+### Tried on 5 Jan 2027
+- 07 g19 steps: jumping at a high wall vs one stone a day into steps (builds on lift vs stairs / brick by brick).
+- 12 g20 pace: walks ahead vs walks at her pace (builds on small acts beating big ones). NEW THING: "tag" question ("Tag the one who walks beside you") to invite tags as comments.
+- 19 g21 hook: "2% a day" scam bait, £9,057 on screen vs £5,000 kept (builds on one choice with two £ results; new topic in rotation: scams).
+
+### To check next time
+- Does the tag question get comments where "which one are you?" got none?
+- Glow vs light-paper once 3+ glow reels per theme are 24 h old.
