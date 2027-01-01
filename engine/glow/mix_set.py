@@ -123,7 +123,32 @@ def hook():
     for i in range(4):add(fx,coin(1.4),1.9+.45*4+.4+(i+1)*1.6,.18)
     add(fx,popp(900),2.25,.4);add(fx,tick(),2.3,.6)
     add(fx,whoosh(.5),12.3,.6);add(fx,slide(700,180,1.1),12.4,.25);add(fx,thud(60,.6),12.9,.5);chime(13,(76,79,84,88))
-KEY=dict(rocks=-2,newyear=2,lantern=-4,umbrella=0,problem=-3,table=3,debt=-5,payday=1,early=-1,seed=2,seesaw=0,escalator=-2,row=2,lights=-3,pension=1,steps=-2,pace=3,hook=0)
+def puzzle():
+    global fx;fx=wind(.03)
+    for i in range(20):
+        a=1.9+i*.5+.45
+        add(fx,popp(760+20*(i%5)),a,.28);add(fx,tick(),a+.01,.35)
+    add(fx,popp(500),9.62,.5);add(fx,crunch(.6),9.75,.45)
+    for j in range(8):add(fx,tick(),9.8+j*.07,.25)
+    add(fx,whoosh(.5),12.0,.45);chime(12.2,(76,79,84,88,91))
+def backpack():
+    global fx;fx=wind(.03);stepfx(.1,11.3,.42,.2)
+    for i in range(7):
+        a=2.0+i*1.35
+        add(fx,thud(90,.25),a+.5,.55);add(fx,crunch(.12),a+.5,.2);chime(a+.5,(79,84),.1,.1);add(fx,bell(sound.m(88),.9),a+1.4,.1)
+    add(fx,thud(70,.4),12.3,.4);chime(12.6,(76,79,84,88,91))
+def strings():
+    global fx;fx=wind(.025)
+    for i in range(4):
+        for j in range(16):
+            a=.3+i*.22+j*.72
+            if a>12.1:break
+            add(fx,coin(1.5+.05*i),a+.75,.08)
+    for i in range(4):
+        a=2.1+i*.42;add(fx,tick(),a,.8);add(fx,popp(1500),a+.02,.35);add(fx,whoosh(.3),a+.05,.2)
+    for i in range(20):add(fx,coin(1+.02*i),1.6+(i*3+3)/60*10.4,.22)
+    add(fx,thud(60,.6),12.3,.6);chime(12.4,(76,79,84,88,91))
+KEY=dict(rocks=-2,newyear=2,lantern=-4,umbrella=0,problem=-3,table=3,debt=-5,payday=1,early=-1,seed=2,seesaw=0,escalator=-2,row=2,lights=-3,pension=1,steps=-2,pace=3,hook=0,puzzle=1,backpack=-2,strings=-1)
 O=[[0,1,2,3,4,5,6,7],[0,2,1,3,2,4,3,5],[4,3,2,1,0,1,2,3],[0,3,2,4,1,3,2,5]]
 if __name__=='__main__':
     for i,n in enumerate(sys.argv[1:]or KEY):

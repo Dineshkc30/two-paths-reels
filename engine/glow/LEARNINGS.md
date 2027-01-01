@@ -30,3 +30,17 @@ Score = likes + 3 x comments. Only posts 24 h+ old. Compared within the same the
 ### To check next time
 - Does the tag question get comments where "which one are you?" got none?
 - Glow vs light-paper once 3+ glow reels per theme are 24 h old.
+
+## 1 Jan 2027 (data pulled for reels of 6 Jan 2027)
+34 posts. Newly 24 h+ old glow reels: sorry/fight (12) 3 likes, rocks (07) 0, snowball (19) 0. Glow so far: motivation 2, 0; relationship 3; finance 0. Still one comment on the whole page.
+- Relationship stays the steadiest theme (3-5 likes). Finance glow reels with long-term growth totals get 0 so far.
+- How sure: very low. Glow averages about 1-1.5 likes, same as light-paper; too few to call.
+
+### Tried on 6 Jan 2027
+- 07 g22 puzzle: one jigsaw piece a day vs waiting for a free week (builds on slow building vs waiting).
+- 12 g23 backpack: worries fill her backpack; one partner never asks, one asks "how are you?" daily (builds on small cheap acts).
+- 19 g24 strings: £42 a month of unused subscriptions vs cancelling, £2,520 over 5 years (topic: bills). NEW THING: number-answer question ("How many do you pay for each month?"), the lowest-effort comment yet.
+
+### To check next time
+- Does a number-answer question get any comments?
+- Tag question (pace, 5 Jan) and specific-answer question (lights, 4 Jan) once 24 h old.
